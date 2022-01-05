@@ -1,0 +1,1 @@
+This project is a text based RPG created in Java for Object Oriented Design class. It utilizes common design patterns such as Singleton to build a simple game in Java.
